@@ -1,0 +1,11 @@
+venv/
+wav2lip-venv/
+Wav2Lip/
+__pycache__/
+*.pt
+*.pth
+.env
+.DS_Store
+temp_answer.*
+.agents/
+Miniforge3.sh

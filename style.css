@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    background-color: #1a1a1e;
+}
+
+/* Скрываем шапку и футер Streamlit */
+header {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* Стили для боковой панели */
+[data-testid="stSidebar"] {
+    background-color: #121214;
+    border-right: 1px solid #2d2d30;
+}
+
+.lab-desc {
+    font-size: 13px;
+    color: #8b8b9e;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* Плашки нейросетей */
+.small-badge {
+    display: inline-block;
+    background-color: #1e1e24;
+    color: #9ca3af;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    border: 1px solid #2d2d30;
+    width: 100%;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.small-badge:hover {
+    color: #a78bfa;
+    border-color: #a78bfa;
+    background-color: #2a2a38;
+}
+
+/* Вкладки */
+button[data-baseweb="tab"] {
+    font-size: 16px;
+    font-weight: 500;
+    color: #9ca3af;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: #a78bfa;
+    border-bottom-color: #a78bfa !important;
+}
+
+/* Экран приветствия */
+.welcome-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    text-align: center;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.welcome-screen h1 {
+    font-size: 36px;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.welcome-screen p {
+    color: #8b8b9e;
+    font-size: 16px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Поле ввода */
+.stChatInput {
+    background-color: #2d2d30 !important;
+    border-radius: 24px !important;
+    border: 1px solid #3d3d40 !important;
+    padding: 5px 15px !important;
+    color: white !important;
+}
+
+.stChatInput:focus-within {
+    border-color: #4d4d50 !important;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Кнопки */
+.stButton > button {
+    background-color: #2a2a38;
+    color: #e2e8f0;
+    border: 1px solid #3d3d50;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background-color: #a78bfa;
+    color: #121218;
+    border-color: #a78bfa;
+}
+
+/* Микрофон */
+iframe[title="audio_recorder_streamlit.audio_recorder"] {
+    background-color: #2d2d30 !important;
+    border-radius: 50% !important;
+    padding: 5px !important;
+    border: 1px solid #3d3d40 !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: all 0.2s;
+}
+
+iframe[title="audio_recorder_streamlit.audio_recorder"]:hover {
+    background-color: #3d3d40 !important;
+    border-color: #4d4d50;
+}
+
+/* Сообщения */
+.stChatMessage {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 10px 0 !important;
+}
